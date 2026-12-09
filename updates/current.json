@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "base_version": "1.0.0",
-  "version": "1.0.11",
+  "version": "1.0.13",
   "files": [
     {
       "path": "artpclnt.dll",
@@ -276,8 +276,8 @@
     {
       "path": "GPUCache/data_1",
       "size_bytes": 270336,
-      "sha256": "ade453607679858a358186e671ec816708d793ce64d07bcb4c0610a518545f91",
-      "url": null
+      "sha256": "4f4d77f2c27046c71ec5d6dfa1c7c987e4b10b7085467880d0c0c1b43629a7ca",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.12/patch-4f4d77f2c27046c71ec5d6dfa1c7c987e4b10b7085467880d0c0c1b43629a7ca.bin"
     },
     {
       "path": "GPUCache/data_2",
@@ -294,8 +294,8 @@
     {
       "path": "GPUCache/index",
       "size_bytes": 262512,
-      "sha256": "5578e703b73110127fccd52dd995ff636513e681027bbd7a279b928526c99683",
-      "url": null
+      "sha256": "f3be017aaf11f87919d9a9f6d9c0408c87638d0d739a44a15bbd4de610467ea0",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.12/patch-f3be017aaf11f87919d9a9f6d9c0408c87638d0d739a44a15bbd4de610467ea0.bin"
     },
     {
       "path": "granny2.dll",
@@ -1230,122 +1230,122 @@
     {
       "path": "pack/secure/bgm.vlp",
       "size_bytes": 23028398,
-      "sha256": "8ea2399069bf95dbc79f5be5c20a8e6e17df7b219ac716d4c25279314f0ebe50",
-      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.3/patch-8ea2399069bf95dbc79f5be5c20a8e6e17df7b219ac716d4c25279314f0ebe50.bin"
+      "sha256": "b554541c67481fa8d9922b404d949447812d03b390f6bd439b8fe7f55cdbe97a",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.12/patch-b554541c67481fa8d9922b404d949447812d03b390f6bd439b8fe7f55cdbe97a.bin"
     },
     {
       "path": "pack/secure/bin.vlp",
       "size_bytes": 7259509,
-      "sha256": "04874b64f771b1e91f748364fd07424df067cc56d55edf616e4e18cfb7b51d21",
-      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.3/patch-04874b64f771b1e91f748364fd07424df067cc56d55edf616e4e18cfb7b51d21.bin"
+      "sha256": "a639e7d3b260e9562f1cfe2f8f760f25e1a4cf94218c594cb6a850b58aef0c9b",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.12/patch-a639e7d3b260e9562f1cfe2f8f760f25e1a4cf94218c594cb6a850b58aef0c9b.bin"
     },
     {
       "path": "pack/secure/effect.vlp",
       "size_bytes": 69407687,
-      "sha256": "820f707036014138580d42f7c7b098fbe0fa4534dfa1becefe2628edc91b2a26",
-      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.3/patch-820f707036014138580d42f7c7b098fbe0fa4534dfa1becefe2628edc91b2a26.bin"
+      "sha256": "26d3b1404dce700cb209e2353778f865089cd95d163129dc17d51200df9589ff",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.12/patch-26d3b1404dce700cb209e2353778f865089cd95d163129dc17d51200df9589ff.bin"
     },
     {
       "path": "pack/secure/etc.vlp",
-      "size_bytes": 82078351,
-      "sha256": "f5da4ff9415039e08f01016a7eb53223d1a390477a55c5a40ee76e33c6bd31f8",
-      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.7/patch-f5da4ff9415039e08f01016a7eb53223d1a390477a55c5a40ee76e33c6bd31f8.bin"
+      "size_bytes": 82538965,
+      "sha256": "0b86f19f79f733c3c9d9506c42006166a47ae9693e6b2c07afcd55ad88f33ce3",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.12/patch-0b86f19f79f733c3c9d9506c42006166a47ae9693e6b2c07afcd55ad88f33ce3.bin"
     },
     {
       "path": "pack/secure/guild.vlp",
       "size_bytes": 7329046,
-      "sha256": "81b3b1f2689b50e7283d58d89c989e9062dfb31f602e3781627c835a016d8451",
-      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.3/patch-81b3b1f2689b50e7283d58d89c989e9062dfb31f602e3781627c835a016d8451.bin"
+      "sha256": "fd87d053295f3b64e6e4d0b31df9bab116456510d7de39e43518304c59bcf62e",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.12/patch-fd87d053295f3b64e6e4d0b31df9bab116456510d7de39e43518304c59bcf62e.bin"
     },
     {
       "path": "pack/secure/icon.vlp",
-      "size_bytes": 14369358,
-      "sha256": "41bb3fbe39d24e243e9cbd894e8346ea417cc8834634380bcb9319bc4c38682e",
-      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.3/patch-41bb3fbe39d24e243e9cbd894e8346ea417cc8834634380bcb9319bc4c38682e.bin"
+      "size_bytes": 14371175,
+      "sha256": "7873ec5e3ebde66626907009604294fd0cb0edeb49cc6adbf4a915e50327caa3",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.12/patch-7873ec5e3ebde66626907009604294fd0cb0edeb49cc6adbf4a915e50327caa3.bin"
     },
     {
       "path": "pack/secure/locale.vlp",
       "size_bytes": 61805855,
-      "sha256": "f4470092e970aa70d38f730078e69b42834e810ce0b3e48c26ad8c8067e0f123",
-      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.3/patch-f4470092e970aa70d38f730078e69b42834e810ce0b3e48c26ad8c8067e0f123.bin"
+      "sha256": "ea0396cd7ccc9f52055969edd4120cb0e99110b3110a0f5fc269c80b4e4286f2",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.12/patch-ea0396cd7ccc9f52055969edd4120cb0e99110b3110a0f5fc269c80b4e4286f2.bin"
     },
     {
       "path": "pack/secure/maps.vlp",
-      "size_bytes": 43260421,
-      "sha256": "ed6a622db3e4e9f8abdb46cd5897d7fa66a23f0152913bd8cda2df1c313de168",
-      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.3/patch-ed6a622db3e4e9f8abdb46cd5897d7fa66a23f0152913bd8cda2df1c313de168.bin"
+      "size_bytes": 44223961,
+      "sha256": "28d156d17b77d9c5158207270045d5fe72cd48bd16260fce6476cb116db1799d",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.12/patch-28d156d17b77d9c5158207270045d5fe72cd48bd16260fce6476cb116db1799d.bin"
     },
     {
       "path": "pack/secure/patch_icons.vlp",
       "size_bytes": 3397402,
-      "sha256": "ef37935b319ac9184f22d5ec24eb06fcde8fe7b5d0b7feef3ce26439040dcb55",
-      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.3/patch-ef37935b319ac9184f22d5ec24eb06fcde8fe7b5d0b7feef3ce26439040dcb55.bin"
+      "sha256": "ab3d33973113bd31ba6a6aacd9c6986ef962024cf4f6f9a9ea297be69c8270ae",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.12/patch-ab3d33973113bd31ba6a6aacd9c6986ef962024cf4f6f9a9ea297be69c8270ae.bin"
     },
     {
       "path": "pack/secure/patch_maps.vlp",
       "size_bytes": 110372832,
-      "sha256": "e4978413514926fb330b544862e4f9f6b68139fd7f8099b1db3104f15d0e0ff7",
-      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.3/patch-e4978413514926fb330b544862e4f9f6b68139fd7f8099b1db3104f15d0e0ff7.bin"
+      "sha256": "287aa9c5967bf0ac7eea4a6434b628e4172d955ff7b2ddcf839e4e464bba2e66",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.12/patch-287aa9c5967bf0ac7eea4a6434b628e4172d955ff7b2ddcf839e4e464bba2e66.bin"
     },
     {
       "path": "pack/secure/patch_models.vlp",
       "size_bytes": 210741301,
-      "sha256": "c3a0264866f8fbd20f46cd55048ca7cb0f368b13515934b96c3265854afb5c49",
-      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.3/patch-c3a0264866f8fbd20f46cd55048ca7cb0f368b13515934b96c3265854afb5c49.bin"
+      "sha256": "a3604da69e4b559647a67f533f50a91ea86650dbe1cd81e85096824354501121",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.12/patch-a3604da69e4b559647a67f533f50a91ea86650dbe1cd81e85096824354501121.bin"
     },
     {
       "path": "pack/secure/patch_models2.vlp",
-      "size_bytes": 32033795,
-      "sha256": "63e2c8a1b24dd7b5ea9e9ca9ab5a8e78cc2151ac9efeb6a8d925d861efad0d2a",
-      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.7/patch-63e2c8a1b24dd7b5ea9e9ca9ab5a8e78cc2151ac9efeb6a8d925d861efad0d2a.bin"
+      "size_bytes": 38297762,
+      "sha256": "aff47692cc4463c4bd1507861abc37e0556f0665276cb0f91547b67df7b2743e",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.12/patch-aff47692cc4463c4bd1507861abc37e0556f0665276cb0f91547b67df7b2743e.bin"
     },
     {
       "path": "pack/secure/patch_systems.vlp",
       "size_bytes": 7961234,
-      "sha256": "a982c9ca975235031ee5b6afa2ec1106e506ead1c1fa3b239ed922b463a96658",
-      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.3/patch-a982c9ca975235031ee5b6afa2ec1106e506ead1c1fa3b239ed922b463a96658.bin"
+      "sha256": "d1eab080dd2eb6ec0293f6ef190b63a47e5f782571b03df52c201fc837dd38eb",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.12/patch-d1eab080dd2eb6ec0293f6ef190b63a47e5f782571b03df52c201fc837dd38eb.bin"
     },
     {
       "path": "pack/secure/property.vlp",
       "size_bytes": 9881309,
-      "sha256": "975b49f85f7c54ef8d1b868c17d46b21e71d2b24831009c7e2c783878ebfcd4a",
-      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.3/patch-975b49f85f7c54ef8d1b868c17d46b21e71d2b24831009c7e2c783878ebfcd4a.bin"
+      "sha256": "6b1cbe9ae46bbe8ade135ec12bf5def0abf2dcdee4af7c9c86f90c15e0547c77",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.12/patch-6b1cbe9ae46bbe8ade135ec12bf5def0abf2dcdee4af7c9c86f90c15e0547c77.bin"
     },
     {
       "path": "pack/secure/root.vlp",
-      "size_bytes": 19675136,
-      "sha256": "7792020a3293ceeb048eaeabe297585f2fb17b41a52991c86e0472bd4b2ad91f",
-      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.7/patch-7792020a3293ceeb048eaeabe297585f2fb17b41a52991c86e0472bd4b2ad91f.bin"
+      "size_bytes": 20244776,
+      "sha256": "a9063c8139e9a7df71b8645a049540e99831357699eb5f910d38a80e3657b90b",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.12/patch-a9063c8139e9a7df71b8645a049540e99831357699eb5f910d38a80e3657b90b.bin"
     },
     {
       "path": "pack/secure/seasons.vlp",
       "size_bytes": 20978189,
-      "sha256": "7bddc63b38ad1b30b070f5bc3ca45e1d8f12557a8f954639fed5d62f745fe491",
-      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.3/patch-7bddc63b38ad1b30b070f5bc3ca45e1d8f12557a8f954639fed5d62f745fe491.bin"
+      "sha256": "271ffa09ecb71936d08b850b7ad621880f060f9e1749b67a89ccaec7a57d25ed",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.12/patch-271ffa09ecb71936d08b850b7ad621880f060f9e1749b67a89ccaec7a57d25ed.bin"
     },
     {
       "path": "pack/secure/sound.vlp",
       "size_bytes": 78911195,
-      "sha256": "ba784a4a4546b4c7ea320e3e6919a3f148ccfa006df3daa29f745d85d3cb05b6",
-      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.3/patch-ba784a4a4546b4c7ea320e3e6919a3f148ccfa006df3daa29f745d85d3cb05b6.bin"
+      "sha256": "5500f9d4fca0a68b0590cfb798c8d957c906175a68bb3e84359f0713bc05cce6",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.12/patch-5500f9d4fca0a68b0590cfb798c8d957c906175a68bb3e84359f0713bc05cce6.bin"
     },
     {
       "path": "pack/secure/terrain.vlp",
       "size_bytes": 51190747,
-      "sha256": "5f96cdd59eef066e2b9705a035cd41fb8f10a8e5944a58115b619e697033014e",
-      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.3/patch-5f96cdd59eef066e2b9705a035cd41fb8f10a8e5944a58115b619e697033014e.bin"
+      "sha256": "1a0f98cb5ec5d1addaa319613943ecd9ff977793b27bc9908f2966349be5c52b",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.12/patch-1a0f98cb5ec5d1addaa319613943ecd9ff977793b27bc9908f2966349be5c52b.bin"
     },
     {
       "path": "pack/secure/textureset.vlp",
-      "size_bytes": 52680,
-      "sha256": "ab3bf476249477bc683d5771e61fdf85cacd2559602f0b5b49f55b4a1647faae",
-      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.3/patch-ab3bf476249477bc683d5771e61fdf85cacd2559602f0b5b49f55b4a1647faae.bin"
+      "size_bytes": 52934,
+      "sha256": "c70211184b491e73b48cf2a552012df006c19f9474043885cda63ff91d796017",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.12/patch-c70211184b491e73b48cf2a552012df006c19f9474043885cda63ff91d796017.bin"
     },
     {
       "path": "pack/secure/tree.vlp",
       "size_bytes": 275756396,
-      "sha256": "59dab35ab75079f04f00b07edd0e6f2a1cd35374f0b1f89a42ba5ae2096a4844",
-      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.3/patch-59dab35ab75079f04f00b07edd0e6f2a1cd35374f0b1f89a42ba5ae2096a4844.bin"
+      "sha256": "4892f310638c7106105bb1661813ea6dc7793888896566c02af7e4e3c63b2fae",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.12/patch-4892f310638c7106105bb1661813ea6dc7793888896566c02af7e4e3c63b2fae.bin"
     },
     {
       "path": "pack/secure/yw_models.vlp",
@@ -1356,8 +1356,8 @@
     {
       "path": "pack/secure/zone.vlp",
       "size_bytes": 346011206,
-      "sha256": "9b116135e618d026dc4f1d78414803d8bdf1a87c31bdec3dab5f30507cbfb7d5",
-      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.3/patch-9b116135e618d026dc4f1d78414803d8bdf1a87c31bdec3dab5f30507cbfb7d5.bin"
+      "sha256": "aa6617963186e04809ef3550f09c1172f6cc3af0c45025442fc3c195c2688f5a",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.12/patch-aa6617963186e04809ef3550f09c1172f6cc3af0c45025442fc3c195c2688f5a.bin"
     },
     {
       "path": "python27.dll",
@@ -5777,15 +5777,27 @@
     },
     {
       "path": "Vilion.exe",
-      "size_bytes": 7298560,
-      "sha256": "d99c69519d21207be86bf1b632589f56440e0552789845579df4ae2111fb6763",
-      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.8/patch-d99c69519d21207be86bf1b632589f56440e0552789845579df4ae2111fb6763.bin"
+      "size_bytes": 6866944,
+      "sha256": "ccb0194cbb2c413353fb2c0edae07c35d695164dbfbe4eda1fffe8432a6957a7",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.12/patch-ccb0194cbb2c413353fb2c0edae07c35d695164dbfbe4eda1fffe8432a6957a7.bin"
+    },
+    {
+      "path": "VilionCombatEffects_2468.csv",
+      "size_bytes": 18742,
+      "sha256": "b9d0e46384b68a98e9ee2f62a3eedf21369f4d27149659fe3c554523362c7f57",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.12/patch-b9d0e46384b68a98e9ee2f62a3eedf21369f4d27149659fe3c554523362c7f57.bin"
     },
     {
       "path": "VilionDX11.ini",
-      "size_bytes": 6237,
-      "sha256": "42d44eeaaba1c254b92bc5c2891de1e36a7c4e7ff30c52bc9b052360b6dea44e",
-      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.6/patch-42d44eeaaba1c254b92bc5c2891de1e36a7c4e7ff30c52bc9b052360b6dea44e.bin"
+      "size_bytes": 6251,
+      "sha256": "510fd42d7ccff19ae52b158ec15b3876a659ff8bc8393405351a55fc5c4bebd6",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.12/patch-510fd42d7ccff19ae52b158ec15b3876a659ff8bc8393405351a55fc5c4bebd6.bin"
+    },
+    {
+      "path": "VilionFrame.ini",
+      "size_bytes": 765,
+      "sha256": "4b65d2c980ee2581851cff8fb96e1b4fde8bb00921500ca9b51e4dcf46e7e176",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.13/patch-4b65d2c980ee2581851cff8fb96e1b4fde8bb00921500ca9b51e4dcf46e7e176.bin"
     },
     {
       "path": "VilionPatcher.exe",
@@ -5794,10 +5806,10 @@
       "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.11/patch-02cd7acd13df3975b6256bb44be43f41f5b430ddf32839b404a108ff56c06b7f.bin"
     },
     {
-      "path": "vilion_client_trace.tsv",
-      "size_bytes": 996363,
-      "sha256": "21f0c1418881bb3ebda18b20e708ffb85dd7cf6cc6a068b4af481a03898cade0",
-      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.9/patch-21f0c1418881bb3ebda18b20e708ffb85dd7cf6cc6a068b4af481a03898cade0.bin"
+      "path": "VilionPerf.ini",
+      "size_bytes": 36,
+      "sha256": "8425bf1d32f2c35c9575faea4fbd3358e3089e0f13b9daf76fab69db65103fc7",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.13/patch-8425bf1d32f2c35c9575faea4fbd3358e3089e0f13b9daf76fab69db65103fc7.bin"
     },
     {
       "path": "Vilion_crash_dump_BE.reg",
@@ -5810,6 +5822,12 @@
       "size_bytes": 282,
       "sha256": "ae41ca7de2e356ce4806c0aaccad8d0aadbf0b661237bdf6c25e4ab7ff83c5cc",
       "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.6/patch-ae41ca7de2e356ce4806c0aaccad8d0aadbf0b661237bdf6c25e4ab7ff83c5cc.bin"
+    },
+    {
+      "path": "WebView2Loader.dll",
+      "size_bytes": 155488,
+      "sha256": "1e6a7d2b10b407073e2f8a9d984e1148d31587e6a9e4617c4148e3d4217e9f61",
+      "url": "https://github.com/FerencVarga2/vilion-updates/releases/download/v1.0.13/patch-1e6a7d2b10b407073e2f8a9d984e1148d31587e6a9e4617c4148e3d4217e9f61.bin"
     }
   ],
   "deleted_paths": [
@@ -5836,6 +5854,7 @@
     "pack/tree",
     "pack/yw_models",
     "pack/zone",
-    "Vili1on.exe"
+    "Vili1on.exe",
+    "vilion_client_trace.tsv"
   ]
 }
